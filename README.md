@@ -2,7 +2,7 @@
 
 Joint project, NLP and Explainable AI, PGE4 INI.
 
-**Team:** [name 1] (A1 to A3), [name 2], [name 3]
+**Team:** Aryan Mattelloo, Monisha Reddy, Osee Ado
 
 ## Install and run
 ```bash
