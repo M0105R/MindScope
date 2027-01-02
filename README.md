@@ -1,8 +1,6 @@
 # Detecting Fake News with NLP: Building, Evaluating and Auditing a Classifier
 
-Joint project for the **NLP** and **Explainable AI** courses, PGE4 INI.
-
-**Team:** Person 1 — data, classical baselines (A1–A3) · Person 2 — neural models (A4–A5) · Person 3 — explainability audit (B1, B3). Replace with member names before submission.
+**Team:** Person 1 (Aryan Mattelloo) — data, classical baselines (A1–A3) · Person 2 (Osee Ado) — neural models (A4–A5) · Person 3 (Monisha Reddy) — explainability audit (B1, B3). 
 
 The goal is twofold: (1) build and compare misinformation classifiers on short political statements and full news articles, and (2) **audit** what those models actually rely on using LIME and ELI5, distinguishing genuine veracity signals from topic, style, speaker and dataset shortcuts.
 
@@ -110,7 +108,7 @@ On LIAR, the gain of the saved DistilBERT over Logistic Regression is **not stat
 
 ---
 
-## Explainability audit (Person 3 — B1 + B3)
+## Explainability audit 
 
 Full write-up: **`RESULTS_XAI.md`**; executed notebook: **`notebooks/03_xai.ipynb`**.
 
