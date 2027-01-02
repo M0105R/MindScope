@@ -1,0 +1,7 @@
+model,example,statement,mean_KL_divergence,fidelity_score,html
+liar_lr,0,U.S. Rep. Lloyd Doggett is the most liberal man in the United States Congress.,0.12372012527499532,0.38757841777006047,char_lr_ex0.html
+liar_lr,1,Says Houstons 18th congressional district has been gentrified and is home to more Anglos than African Americans.,0.07404545066691008,0.6185303481349288,char_lr_ex1.html
+liar_lr,5,ACORN could get up to $8.5 billion more tax dollars despite being under investigation for voter registration fraud in a dozen states.,0.13672205224414608,0.48147902824359223,char_lr_ex5.html
+liar_lr,6,"When Atlanta Police Chief George Turner was interim head of the department, overall crime fell 14 percent and violent crime dropped 22.7 percent.",0.07272319619053304,0.7247881294309952,char_lr_ex6.html
+bilstm,0,U.S. Rep. Lloyd Doggett is the most liberal man in the United States Congress.,0.03281172530742963,0.9441827320746027,char_bilstm_ex0.html
+bilstm,5,ACORN could get up to $8.5 billion more tax dollars despite being under investigation for voter registration fraud in a dozen states.,0.06474213734111738,0.8320894668939598,char_bilstm_ex5.html

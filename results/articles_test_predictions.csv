@@ -1,0 +1,590 @@
+id,title,label,pred_lr,p_fake_lr,pred_svm
+1318,Rachel Maddow made them fight: She’s the reason for the tense Hillary/Bernie fireworks,real,real,0.1286,real
+2323,N.J. Gov. Christie walks a fine line on gay marriage,real,real,0.0097,real
+9413,"The amazing AquTru water filter, version 2.0, is now in stock: I've snagged 500 units for Natural News readers at a deep discount",fake,fake,0.9334,fake
+10553,Obamacare Architect on Rising Premiums: It’s Not a Big Increase,fake,fake,0.908,fake
+7646,Report: It Still Nowhere Near Okay To Act Like Donald Trump - The Onion - America's Finest News Source,fake,fake,0.915,fake
+6832,Podesta Brothers Kidnapped a 3yo British Girl in Portugal - Wikileaks,fake,fake,0.9564,fake
+3822,"White House, Republicans work together in final push on trade bill",real,real,0.0585,real
+6153,"SHOCK STATEMENT: Anthony Weiner SPEAKS, Drops LEGAL NUKE On Hillary",fake,fake,0.9843,fake
+6571,Hillary emails 'whitelisted' for Obama's BlackBerry,fake,real,0.416,real
+1732,Democratic debate 2015: Hillary Clinton and Bernie Sanders finally face off,real,real,0.0161,real
+5724,Trump The President: What Does That Mean For The World? - CounterCurrents.org,fake,fake,0.8009,fake
+9753,Scientists Find A Plant That Could Treat Diabetes And Kill Cancer Cells,fake,fake,0.8253,fake
+6765,The FBI and DOJ Summed Up By One BRUTAL Cartoon,fake,fake,0.8721,fake
+1415,6 Questions Ahead Of The Trump-Fox Split-Screen 'Squirmish',real,real,0.0104,real
+7713,"BOOM! This Is How President Reagan Handled Protesters: ""Negotiate? What is there to negotiate?"" [Video] » 100percentfedUp.com",fake,fake,0.9685,fake
+10147,Why Russia’s army can’t complete its modernization program,fake,fake,0.9418,fake
+6373,CodeSOD: A Type of Test,fake,fake,0.8739,fake
+4928,Clinton Enters Fall With Key Advantages in White House Race,real,real,0.016,real
+411,Democrats hand Obama a stinging defeat on trade deal,real,real,0.0767,real
+5751,When Will It End? Police Clash with Pipeline Protesters,fake,fake,0.8649,fake
+7087,DNC Files Lawsuit to Bar Citizen Journalists From the Polls,fake,fake,0.7913,fake
+5343,10 Ways Russia is Preparing For World War 3,fake,fake,0.9556,fake
+324,Manhunt shifts to lone cabin in upstate New York: Prisoner hideout?,real,real,0.2511,real
+2535,The judge immigration foes wanted,real,real,0.0931,real
+522,House GOP smells victory in budget battle,real,fake,0.936,fake
+7907,Comment on FBI: No link between Trump and Russian government by Christian Zionist,fake,fake,0.9856,fake
+1908,Ted Cruz: Democratic Party home to 'liberal fascism' against Christians,real,real,0.0258,real
+707,Libertarian Party set to pick nominee at convention,real,real,0.0295,real
+1617,"Poll: Hillary Clinton tops Donald Trump, GOP field on handling terror",real,real,0.0455,real
+6157,What Is To Be Done?,fake,fake,0.6357,fake
+1710,Jeb Bush has 'grave doubts' about Donald Trump in WH,real,real,0.0723,real
+8596,"China, Russia, The Silk Road, Commodities, Nixon And A Massive Bull Market In Gold & Silver",fake,fake,0.8127,fake
+5966,6 Natural Herbs To Prevent Mental Disorders,fake,fake,0.9456,fake
+10138,Inside The Mind Of An FBI Informant; Terri Linnell Admits Role As Gov’t Snitch,fake,fake,0.8866,fake
+6275,Comment on 4 Fascinating Things Quantum Physics Does In Nature by para kazanmak,fake,fake,0.88,fake
+7590,Puh-LEEZE! DOJ’s ‘policy’ reminder to FBI is shameless (especially considering THIS) – twitchy.com,fake,fake,0.9879,fake
+9623,Julian Assange October Surprise REVEALED,fake,fake,0.996,fake
+8508,The FBI's Clinton Investigation Is Wider Than Assumed,fake,fake,0.9245,fake
+1568,Donald Trump is reinventing the GOP in his image: The secret Republican memo that admits what already should have been obvious,real,real,0.1255,real
+1704,Clinton charities reportedly will refile tax returns due to foreign donation reporting errors,real,fake,0.7517,fake
+3535,'Massive' French airstrikes hit Islamic State to retaliate for attacks,real,real,0.3539,real
+9402,This anti-Trump advert on the side of a bus is really visually clever and you have to see it in motion,fake,fake,0.9738,fake
+7132,AT&T-Time Warner Merger: Another Media Consolidation That Puts Profits Over Consumers,fake,fake,0.6662,fake
+10404,"Comment on St. Charles Borromeo, Patron Saint of Catechists and Seminarians by jose",fake,fake,0.8346,fake
+7937,Sufism in the Service of Empire: the Case of the Maryamiyyah,fake,fake,0.8804,fake
+8422,NATO Buildup in Eastern Europe: ‘We’ve Only Seen the Tip of the Iceberg’,fake,fake,0.9513,fake
+7616,Comment on Donald Trump Tells Veterans He’s ‘Financially Brave’ by Debbie Menon,fake,fake,0.9308,fake
+9396,The announcement for Wales’ first female bishop attracted quite a crowd,fake,fake,0.9492,fake
+2808,"On Capitol Hill, deep skepticism persists as lawmakers react to Iran deal",real,real,0.0091,real
+1839,Biden faces hurdles as he weighs late 2016 bid,real,real,0.014,real
+2103,"Climate change happening 'right now,' Obama says ahead of Alaska trip",real,real,0.1206,real
+8218,The Real Reason Behind Saakashvili's Resignation,fake,fake,0.7892,fake
+565,The U.S. government’s predatory-lending program,real,real,0.0927,real
+4708,"Hannity: WikiLeaks Has Proven That ""Everything The Conspiracy Theorists Said"" Was True",real,fake,0.8372,fake
+5855,Dakota Pipeline Protests Are Working! One Bank May Pull Funding of Pipeline Build,fake,fake,0.9565,fake
+8333,Technology Blackout Feared As Solar Storm Hits Earth,fake,fake,0.9472,fake
+6369,Like a “Concentration Camp” Police Mark DAPL Protesters with Numbers and Lock Them in Dog Kennels,fake,fake,0.8605,fake
+1019,"In a revealing interview, Trump predicts a ‘massive recession’ but intends to eliminate the national debt in 8 years",real,real,0.0114,real
+724,Why Trump is dredging up 1990s attacks against the Clintons,real,real,0.1418,real
+5259,"In clash between Trump and the Khans, new signs of a cultural and political divide",real,real,0.0192,real
+25,Planned Parenthood gets over $500 million annually in public funds. Here's where it goes.,real,real,0.121,real
+5441,GOD Has Chosen Trump,fake,fake,0.7053,fake
+10547,VIDEO: Watch Newt Gingrich UNLOAD on Megyn Kelly Over Trump,fake,fake,0.538,fake
+836,The new mess Republicans have created for themselves: Clinton’s brutal anti-Trump ad highlights why the GOP can’t plausibly endorse Trump,real,real,0.073,real
+10194,Who rode it best? Jesse Jackson mounts up to fight pipeline; Leonardo DiCaprio to the rescue?,fake,fake,0.9939,fake
+4271,Sanders won't call for release of Clinton's bank speech transcripts,real,real,0.0443,real
+10236,Trump Wants To Appoint Alt-Right Propagandist Steve Bannon As His Chief Of Staff,fake,fake,0.6287,fake
+1626,Megyn Kelly tears into Ted Cruz over ridiculous debate demands: “Would we have to submit our voting records to you?”,real,real,0.0738,real
+5820,15 Secret iPhone Codes And Tricks,fake,fake,0.8914,fake
+8371,Federal Employee With Stage IV Cancer May Lose Job For Taking Medical Marijuana,fake,real,0.4849,fake
+6264,780 Palestinian homes razed in occupied W Bank's Area C in 2016,fake,fake,0.9135,fake
+9583,ELECTION EVE BOMBSHELL : Wikileaks Reveals Analysts at Intelligence Firm Believe Hillary Killed Vince Foster – TruthFeed,fake,fake,0.9659,fake
+4201,GOP elites are now resigned to Donald Trump as their nominee,real,real,0.0073,real
+1258,Republican Debate: Trump's absence leaves three winners and two losers,real,real,0.0739,real
+8576,Guy On Pills Has 5 Hour Chat With Hand After Girl Told Him “Talk To The Hand” – Wundergroundmusic.com,fake,fake,0.6631,fake
+1153,How Donald Trump blindsided the GOP: Inside the uprising the establishment never imagined — and didn’t see coming,real,real,0.4634,real
+7049,Celebrity Deathmatch: Darkmoon Sages Make Their Final Predictions on US Election,fake,fake,0.9425,fake
+552,America is criminalizing Black teachers: Atlanta’s cheating scandal and the racist underbelly of education reform,real,real,0.4037,real
+7812,"Bishop Williamson on Putin, Putin’s Meeting with Pope Francis, and the Fr. Gruner-Russian Meeting",fake,fake,0.9697,fake
+1240,Trump Smirks As Beltway GOP Crumbles,real,real,0.0745,real
+3528,Clinton says U.S. is ‘not winning’ the war against the Islamic State,real,real,0.0098,real
+4090,Poroshenko sworn in as Ukraine's president,real,fake,0.6184,fake
+412,GOP’s demonic new crusade: Right-wing zealots look for even crueler ways to treat the poor like garbage,real,real,0.3113,real
+8223,Help Blow Up the Globalists Plot to Steal the Presidency- Make This Go Viral,fake,fake,0.9364,fake
+3395,State Department spokeswoman floats jobs as answer to ISIS,real,real,0.0262,real
+955,It’s on: Tensions between Trump and the GOP escalate in public fight,real,real,0.0292,real
+5148,How 2016 became the fact-check election,real,real,0.1564,real
+3298,"McConnell, after his no-shutdowns pledge, quickly finds himself boxed in",real,real,0.0133,real
+10091,"PIERS MORGAN: “Get Off Your High Horse, Hillary. Only ONE Candidate is Up To Her Neck in FBI Probes and Her Name Isn’t Donald” – TruthFeed",fake,fake,0.9234,fake
+9536,BREAKING: Putin Issues Massive Warning to the West,fake,fake,0.8888,fake
+2528,"Sorry Jeb, 'anchor babies' is a slur",real,real,0.0554,real
+6287,Supreme Court Decides to Weigh in On Transgender Rights,fake,real,0.4817,real
+9814,"Iranians Spend $2.1b on Beauty Products Annually, 3 Times more than Their European Counterparts",fake,fake,0.7616,fake
+3990,"Russian jet crashes in Egypt's Sinai Peninsula, killing 224 people",real,real,0.1082,real
+8752,Confirmed: Public overwhelmingly (10-to-1) says media want Hillary to win,fake,fake,0.7856,fake
+1668,The inside story of Trump campaign’s connections to a big-money super PAC,real,real,0.0496,real
+8474,Trump or Clinton?,fake,fake,0.9335,fake
+6434,"Former GOP Congressman Goes Full Trump, Encourages Armed Revolt If Clinton Wins",fake,fake,0.866,fake
+9554,Your dog probably has better healthcare than you do,fake,fake,0.8185,fake
+334,Manhunt for escaped killers expands to Vermont,real,real,0.1342,real
+10523,Russian warships ready to strike terrorists near Aleppo,fake,fake,0.9134,fake
+7146,THE POLLS CAN NO LONGER BE RIGGED THIS ELECTION,fake,fake,0.9578,fake
+9555,Comment on WikiLeaks Shocker: Clinton Camp Considering Paul Ryan Relative as Supreme Court Nominee by Richard Johnson,fake,fake,0.7935,fake
+1679,Why Jeb Bush’s campaign has gone so wrong,real,real,0.0573,real
+2527,Alabama Sen. Sessions Backs Trump’s Immigration Platform,real,fake,0.5434,fake
+9098,The She-Devil,fake,fake,0.6632,fake
+5280,Att’y General Loretta Lynch Pleads The 5th When Asked Questions About Obama’s Iran Ransom Payment,fake,fake,0.6586,fake
+2572,"Unions fight to preserve Obama’s immigration actions, their members",real,real,0.0892,real
+4398,"Head Of Medicare, Who Oversaw Obamacare Rollout, Will Step Down",real,real,0.3298,real
+5086,Bill Clinton makes powerful case for Hillary in personal speech at the DNC,real,real,0.091,real
+973,Outsider campaigns seek inside track,real,real,0.0088,real
+2881,Iraq's Al-Abadi making in-person appeal to Obama for financial help,real,real,0.0281,real
+598,California governor signs bill to automatically register people to vote,real,real,0.4087,real
+3760,Report: Freddie Gray may have intentionally tried to injure self in police van,real,real,0.0729,real
+3700,Sunday in Charleston: Worship at Emanuel AME,real,real,0.1374,real
+684,US election 2016: Can Clinton win over Republican moderates?,real,real,0.0319,real
+6905,Marcus Mumford after Bundy verdict.,fake,fake,0.9407,fake
+5033,Did Trump go too far?,real,real,0.0138,real
+2152,The White House wants to cut methane emissions from oil and gas operations,real,real,0.3066,real
+4005,"Russia launches airstrikes in northern Syria, senior military official says",real,real,0.0889,real
+7860,Noam Chomsky and Ralph Nader Recently Had Their First Public Conversation (Video),fake,fake,0.9324,fake
+10469,"Election Countdown and the Russians, with Trevor Loudon",fake,fake,0.9706,fake
+5999,Iraq ‘Ready For War’ With Turkey Over Who Should Control Mosul After Isis,fake,fake,0.8388,fake
+10486,US Moving ISIS Fighters From Iraq To Syria To Topple Assad,fake,fake,0.7562,fake
+2235,Clinton campaign stiff-arms reporter in coverage pool,real,real,0.2819,real
+5943,North Dakota Police Arrest Over 140 Pipeline Protesters,fake,fake,0.8995,fake
+6872,"‘Can’t build a wall, hands too small!’ – NYC anti-Trump protest (Streamed live)",fake,fake,0.9547,fake
+9367,NATO Considers Russian Warships Sailing in Mediterranean 'Acceptable',fake,fake,0.9129,fake
+5191,"Do Trump's Groping, Clinton's Lying, &amp; Johnson's Honesty Disqualify Them from the Presidency?",real,fake,0.8097,fake
+5020,'The only other option': Bernie Sanders backers turn to Green party's Jill Stein,real,real,0.2902,real
+3509,The scariest thing about Brussels is our reaction to it | Simon Jenkins,real,fake,0.5091,fake
+9640,Now waiting for the results | Opinion - Conservative,fake,fake,0.8861,fake
+5332,Russian Researchers Discover Secret Nazi Military Base ‘Treasure Hunter’ in the Arctic [Photos],fake,fake,0.8726,fake
+3188,"It’s Cruz, not Trump, who looks more like favorite to win GOP nomination",real,real,0.011,real
+9211,"Shiite militia says it is close to Tal Afar, which Turkey has warned is off limits",fake,fake,0.7868,fake
+205,Wingnuts have a death-grip on Congress: Why Paul Ryan can’t control the House GOP,real,real,0.1083,real
+3531,Iowa Christians struggle to square faith with fear over refugees,real,real,0.0252,real
+3619,Jake Tapper: Where were U.S. leaders in Paris march?,real,real,0.0869,real
+6315,New French Law Makes It Illegal To Contact Employees After Work Hours,fake,fake,0.8787,fake
+2009,Rubio reignites Cuba debate with Senate hearing,real,real,0.0184,real
+2484,"HHS announces small extension for ObamaCare sign-up, bigger delay next year",real,real,0.1838,real
+600,"Election results: Bevin wins in Kentucky, Ohio rejects pot",real,real,0.0815,real
+8734,"“MODERATE” INDONESIA: Protest against a Christian governor turns violent as more than 100,000 Muslims demand death for Christian governor who “blasphemed” Islam",fake,real,0.1946,real
+9900,This dad’s tweets about Halloween with his young daughters are brilliant,fake,fake,0.9813,fake
+3451,Is the Supreme Court poised for a shift to the right?,real,real,0.0353,real
+1431,Democratic town hall: Will Clinton pitch backfire? (Opinion),real,real,0.0508,real
+4755,Mike Pence won the debate by throwing Donald Trump under the bus,real,real,0.1256,real
+8824,2:00PM Election Day Water Cooler 11/8/2016,fake,fake,0.7537,fake
+7564,Donald Trump May Have Broken The Law To Avoid Paying Federal Income Taxes,fake,fake,0.5245,fake
+6869,THIS IS COMEY’S LAST CHANCE FOR REDEMPTION – TruthFeed,fake,fake,0.9112,fake
+2524,Appeals court rules against Obama immigration plan,real,real,0.0848,real
+693,A report said Trump's donations to vets might be shady. His response was predictable.,real,real,0.0387,real
+9447,U.S. Taxpayers Pay AT&T Millions of Dollars a Year For the Privilege of Spying on Them,fake,fake,0.7557,fake
+10008,Israeli Minister sparks Scandal after showing Satisfaction at Italy's Earthquakes,fake,fake,0.8083,fake
+9114,"PayPal Founder Blasts ""Corrupt Media, Intolerant Left"", Defends Trump",fake,fake,0.5728,fake
+3904,Angela Merkel to Visit White House on Feb. 9,real,real,0.2929,real
+7451,Tony Blair helpfully describes Remain voters as ‘insurgents’,fake,fake,0.8422,fake
+3522,Donald Trump featured in new jihadist recruitment video,real,real,0.0876,real
+7341,Girl Horrified At What She Watches Boyfriend Do After He Left FaceTime On,fake,fake,0.6481,fake
+9620,Trump Victory Necessary to Get US Into World War?,fake,fake,0.9694,fake
+4995,"As His Campaign Crumbles, Trump Is Spending His Day Fighting With MSNBC's Joe Scarborough",real,fake,0.6874,fake
+75,The Oregon standoff and America’s double standards on race and religion,real,real,0.3176,real
+5690,Fundamentals Will Take Gold & Silver Higher Now,fake,fake,0.8972,fake
+7544,World's Oldest Person Had Smoked For 76 Years,fake,fake,0.7286,fake
+3608,Kerry to go to Paris in gesture of sympathy,real,real,0.0648,real
+2982,Rand Paul wraps 'filibuster' over Patriot Act and NSA surveillance,real,real,0.0258,real
+8870,8 POINTS VANISH IN 4 DAYS,fake,real,0.4611,real
+5583,Re: WATCH and laugh: literally the BEST vine of Hillary from the 2016 campaign … so far,fake,fake,0.9936,fake
+5221,Fact-checking the vice-presidential debate between Kaine and Pence,real,real,0.019,real
+113,Walter Scott's family plans burial,real,real,0.1538,real
+4120,"Fuming over Ryan, some conservative voices turn on the Freedom Caucus",real,real,0.0358,real
+1820,"Mitt Romney Was Right: To win in 2016, here's what Republicans must do now",real,real,0.3324,real
+7209,Militias prepare for election unrest while Christians fast,fake,fake,0.8913,fake
+3769,Camden Yards briefly closed off as Freddie Gray protests intensify in Baltimore,real,fake,0.5945,fake
+604,Koch Groups To Spend Nearly $1 Billion On 2016,real,real,0.1234,real
+7288,Clinton policy on Syria would lead to WW III: Trump,fake,fake,0.9093,fake
+8373,WW3 averted? Putin congratulates Trump! [Video],fake,fake,0.957,fake
+6211,"In hats and t-shirts, Trump fans rally in Jerusalem’s Old City",fake,real,0.4361,real
+6398,Ooh Fuck,fake,fake,0.8618,fake
+6280,"Because of Hillary Clinton, Emergency-Contraception Is Banned In Honduras",fake,fake,0.6087,fake
+9184,Donald Trump Destroyed as Fact Checker Reveals Trump Lies 20 to 37 Times Per Day,fake,fake,0.8675,fake
+517,"As deadlines come and go, Puerto Rico's debt crisis grows (+video)",real,real,0.3099,real
+9989,No Account for You,fake,fake,0.695,fake
+9947,UNsilenced: Whistleblower Exposes UN Culture of Corruption,fake,fake,0.6777,fake
+4757,Why the way we pick our VPs is terrible,real,real,0.0841,real
+248,11 Benghazi takeaways: One for each hour,real,real,0.0129,real
+6281,Will an Anti-Trump Color Revolution engulf the US?,fake,fake,0.9572,fake
+6402,WIKILEAKS BOMBSHELL : Chelsea Clinton Used Foundation CHARITY Money for Her LAVISH Wedding and “Life” – TruthFeed,fake,fake,0.9708,fake
+6499,"PHARRELL WILLIAMS BEGS WOMEN TO VOTE HILLARY: SHE’S DISHONEST, BUT SO ARE YOU",fake,fake,0.7145,fake
+2043,"On Midterm Trail, Hillary Clinton Tests Themes for Possible 2016 Run",real,real,0.3157,real
+1164,Does Bernie Sanders really want to win? Three Democratic debate takeaways,real,real,0.1383,real
+926,Kasich: ‘My Republican Party doesn’t like ideas’,real,real,0.0234,real
+3506,"Thanks to Obama, the terrorist cancer is growing",real,real,0.1362,real
+4022,Russia carries out new airstrikes in Syria,real,real,0.309,real
+7262,Will Barack Obama Delay Or Suspend The Election If Hillary Is Forced Out By The New FBI Email Investigation?,fake,fake,0.8238,fake
+125,"In West Baltimore, some residents see rioting as a rational response to daily despair",real,real,0.1143,real
+2206,New tensions erupt between the White House and Netanyahu,real,real,0.013,real
+7297,Hillary Clinton Appears Disoriented And Confused At New York Airport Day Before Presidential Election,fake,fake,0.7665,fake
+5241,A new 50-state poll shows exactly why Clinton holds the advantage over Trump,real,real,0.0438,real
+9684,Will The Deep State Win The Election?,fake,fake,0.9277,fake
+8189,"As fixes for Obamacare begin, meet the hopelessly confusing ‘all-payer model’",fake,real,0.1698,real
+10507,Hillary Admits In Leaked Email That Clinton Donors Are Funding ISIS,fake,fake,0.9016,fake
+333,Dogs hit escapees' scent at gas station near prison,real,real,0.2054,real
+44,Donors to G.O.P. Candidates: You’re on Your Own,real,real,0.0539,real
+2080,"Global warming worsened the California drought, scientists say",real,real,0.3616,real
+1405,KRAUTHAMMER: Jeb Bush had a breakout performance in the Fox News debate,real,real,0.0711,real
+2760,2016ers hail release of U.S. prisoners held by Iran as Republicans slam Obama policy,real,real,0.0099,real
+2632,"Cleveland police are out of control, say the feds. Now they're making a deal to change.",real,real,0.2732,real
+5418,Gingrich slut-shames Megyn Kelly,fake,fake,0.8147,fake
+1037,"Who's Best For Hispanics? Clinton, Sanders Debate",real,real,0.0201,real
+3199,"Reuters-Ipsos Poll: Trump, Bush in Virtual Dead Heat",real,real,0.0321,real
+3382,Kerry Adviser Marie Harf in Twitter Fight Over Iran Nukes,real,real,0.4799,real
+1107,GOP candidates set aside insults,real,real,0.0102,real
+6911,Debate: NATO's eastward expansion,fake,fake,0.6948,fake
+1243,Turnout is name of the game in Iowa caucuses,real,real,0.0343,real
+4008,Trudeau Elected Canada's Prime Minister As Liberals Assume Power,real,real,0.1809,real
+8580,"Project Veritas Video 4 - 20K Bribery to DNC, Chaos at Trump Rallies",fake,fake,0.865,fake
+1614,The fourth GOP debate is more about the party’s path than personal attacks,real,real,0.0058,real
+2372,Fact-checker takes Obama to task for gun claims,real,real,0.4025,real
+9410,Police Departments Refuse Participation In Dakota Access Pipeline Crackdown,fake,fake,0.8233,fake
+4526,Delta State shooting: Shannon Lamb kills himself,real,real,0.4334,real
+5953,Fifth Varshavyanka submarine joins Russia’s Navy | Russia & India Report,fake,fake,0.9131,fake
+2016,Is Jeb Bush conservative enough?,real,real,0.01,real
+9332,"Is Halloween Evil? Why Witches, Occultists And Satanists Celebrate Halloween And Why You Should Not",fake,fake,0.8369,fake
+6627,Dakota Access v Human Rights,fake,fake,0.9053,fake
+8206,"Just When You Thought It Was Safe To Swim, Scientists Discovered A Two-Headed Shark",fake,fake,0.8574,fake
+2169,The teachable moment of Saudi Arabia’s economic threat against the United States,real,real,0.2259,real
+5062,Clinton fact-checked on 'truthful' claim in email scandal,real,real,0.2336,real
+9339,5 Things Teachers Are Doing During Midterm That Isn’t A Massive Session,fake,fake,0.7115,fake
+9355,"Our bad-tempered behaviour is not a cry for help, say old men",fake,fake,0.7566,fake
+4295,The media needs to stop telling this lie about Donald Trump. I’m a Sanders supporter — and value honesty,real,real,0.3756,real
+6769,Russophobia: War Party Propaganda    : Information,fake,fake,0.9623,fake
+9308,Putin’s Adviser Takes Credit For Trump Victory: ‘Maybe We Helped A Bit With Wikileaks’,fake,fake,0.9157,fake
+1263,Draft-Dodger Trump Said Sleeping Around Was My ‘Personal Vietnam’,real,real,0.2955,real
+4218,"Protesters try to block access to Trump rally in Arizona, ahead of big primary in border state",real,real,0.0758,real
+3058,The Iran Deal and the Cost of Political Polarization | RealClearPolitics,real,real,0.0856,real
+719,The Dems’ lethal weapon: Elizabeth Warren is the only Democrat that can cut Donald Trump down to size,real,real,0.2657,real
+5610,"BUSTED! Pro-Trump PAC Rep Admits To Voter Suppression Campaign Targeting Blacks, Suburban Mothers",fake,fake,0.8797,fake
+9275,Sesame Seeds for Knee Osteoarthritis,fake,fake,0.8941,fake
+5417,"Remember Those Rumors Megyn Kelly is Leaving Fox News? Well, Her Contract Just Went Public",fake,fake,0.6048,fake
+7869,"After Terrorizing America With Zika Scaremongering, MSM Admits Zika Doesn't Cause Brain Deformities",fake,fake,0.9329,fake
+10538,An Angry John Podesta Issues A Statement On “Reopening” Of FBI Probe,fake,fake,0.9391,fake
+5932,Almost 100 Missing After Boat Carrying Migrants Sinks Off Libyan Coast,fake,fake,0.8961,fake
+5222,"In era of Trump, spin cycle gets a makeover",real,real,0.1192,real
+2886,How Obama Abandoned Democracy in Iraq,real,real,0.2604,real
+4096,There’s a good reason protesters at the University of Missouri didn’t want the media around,real,real,0.2838,real
+1809,"100,000 people have come to recent Bernie Sanders rallies. How does he do it?",real,real,0.0598,real
+7632,"Bankrupt Hanjin breaks stalemate, vessels begin cargo unload",fake,fake,0.8836,fake
+3122,Ky. clerk says won’t personally authorize gay marriage licenses -- or interfere,real,real,0.0528,real
+105,Let’s make the South stop lying: The right’s war on our history — and truth — must be defeated now,real,real,0.2095,real
+7799,Comment on Useful Idiots for Islam by MomOfIV,fake,fake,0.8736,fake
+8260,The World is Waking Up and it’s Magic to Watch,fake,fake,0.9552,fake
+5700,Hillary Emails: “Taken Care Of”,fake,fake,0.8139,fake
+7855,Stabbing Injures Seven People in Newark Home · Guardian Liberty Voice,fake,fake,0.8603,fake
+6084,Today is the day! | Opinion - Conservative,fake,fake,0.8903,fake
+5951,The words Extraordinary Claims needs to be banished when talking Extraterrestrials,fake,fake,0.7496,fake
+2233,"Obama AWOL in Paris: Message to America, allies is we don't care",real,real,0.2167,real
+5372,Texas Cop Fired For Feeding ‘Feces’ Sandwich To Homeless Man,fake,real,0.4554,real
+3800,Fact checking the 2016 State of the Union address,real,real,0.128,real
+10240,"Clinton crime family must be taken down... ARREST THEM ALL: Clinton, Podesta, Abedin, Lynch, Mook, Stephanopoulos and all the co-conspirators",fake,fake,0.9765,fake
+2212,Obama reportedly snubs NATO chief as Russia makes new threats against allies,real,real,0.3036,real
+8560,"Politico Tries to Destroy Trump, But It Backfires IMMEDIATELY",fake,fake,0.9063,fake
+3256,Why raising the Social Security retirement age really does hurt the poor the most,real,real,0.2527,real
+7732,"Hillary Isn’t Only One Who Suffers Memory Loss, Look What Bill Just Did….",fake,fake,0.7277,fake
+4232,Here comes the opposition book: Clinton and her allies prepare for Trump,real,real,0.02,real
+3953,Obama On Climate Change: 'I Actually Think We're Going To Solve This Thing',real,real,0.0811,real
+7182,White House CANCELS all Obama Appearances at Hillary Campaign Events! ! ! | RedFlag News,fake,fake,0.8428,fake
+8391,North Korea Threatens ‘Sacred’ Nuclear War Against Israel if this country continue supporting ISIS,fake,real,0.3703,real
+10085,Climate Engineering And Cryosphere Collapse,fake,fake,0.9596,fake
+2260,Supreme Court rules gay couples nationwide have a right to marry,real,real,0.0235,real
+1221,Kentucky Sen. Rand Paul suspends presidential campaign,real,real,0.0286,real
+10045,With Dire Situation in America for Voters; Homeschool Enrollment Doubles,fake,fake,0.9809,fake
+7475,"Doorway on Moon Found at Bancroft Crater, Google Map, Oct 2016, Photos | Paranormal",fake,fake,0.9644,fake
+373,Sanders says he's backing DNC chair's primary opponent,real,real,0.0255,real
+2060,The 6 most important parts of Donald Trump's energy policy,real,real,0.2309,real
+6883,#Podesta21: Clinton’s ‘Twisted’ Behavior ‘Smacks of Acting Above the Law’,fake,fake,0.9421,fake
+7452,Clinton campaign blames FBI director for loss to Trump,fake,fake,0.9113,fake
+8016,Anonymous: World War 3 Is On The Horizon (In 2016),fake,fake,0.8958,fake
+2433,The Freakout From An Obamacare Ruling Could Be Unlike Anything We've Seen,real,real,0.0956,real
+3786,Body parts found in suitcase left on sidewalk,real,real,0.3366,real
+5311,Black Lives Matter LOSES: America’s Respect For Police SURGES,fake,real,0.3343,real
+7082,IRONY ALERT: First Person Arrested For Voter Fraud Is A Trump Supporter,fake,fake,0.9206,fake
+5486,Guess Who Ordered Hillary To Leave Our Men To Die In Benghazi,fake,fake,0.965,fake
+8186,One Photo Sums Up How Differently America Treats People Of Color And The White Bundy Militiamen,fake,fake,0.9815,fake
+2735,Brian Williams Under Fire Over His Shifting Story Of Iraq Helicopter Attack,real,real,0.2088,real
+6068,Candace Cameron Bure Dishes on the Main Conservative Issue Driving Her to the Polls,fake,fake,0.7005,fake
+9944,"Dakota Access Pipeline violence grows as militarized police use extreme force, tear gas on praying protesters",fake,fake,0.8251,fake
+218,Speaker Paul Ryan: Let's live in the Christmas spirit,real,fake,0.7542,fake
+10031,"Don’t Root, Root, Root for the Racist, Red-Face Team from Cleveland",fake,fake,0.7756,fake
+9494,Venezuela crisis enters dangerous phase as Maduro foes go militant,fake,fake,0.845,fake
+2098,The folly of Obama's Clean Power Plan,real,real,0.4445,real
+233,"Congressional leaders pushing debt limit plan, ahead of speaker vote",real,real,0.0324,real
+8455,"Hillary Clinton’s $500,000 Bribe to the FBI Came Through Virginia – CONFIRMED!",fake,fake,0.7842,fake
+5551,"NGOs should condemn terrorists in Syria, not Russia fighting them – Foreign Ministry",fake,fake,0.9403,fake
+1956,Sen. Rand Paul Announces 2016 Presidential Run,real,real,0.0152,real
+8053,Putin “Collecting” Former US Allies,fake,fake,0.8988,fake
+3048,The NRA-ification of the Republican Party,real,real,0.1328,real
+8593,Trump Supporter Arrested for Voting Twice…to fight “vote rigging”,fake,fake,0.9408,fake
+848,Starnes: Donald Trump is not a conservative,real,real,0.1168,real
+6815,Culchie Tries To Explain Rules Of 25 One More Time,fake,fake,0.7131,fake
+1151,Bernie has already won the future of the Democratic Party,real,real,0.1771,real
+4278,Winners and losers from the 7th Republican presidential debate,real,real,0.0241,real
+5290,"BRINK OF WAR: UK sends TANKS, DRONES and 800 SOLDIERS to Russian border as tensions grow",fake,fake,0.9197,fake
+594,"Election 2015 Highlights: Who Won, Who Lost?",real,real,0.4678,real
+5808,Vote Vote Vote,fake,fake,0.8977,fake
+8190,Kim Kardashian The Queen Of Selfies Retires Her Booty From Breaking The Internet,fake,fake,0.8947,fake
+5172,"Defying Republican orthodoxy, Trump trashes trade deals and advocates tariffs",real,real,0.0458,real
+2216,Why Obama Has His Work Cut Out For Him On Getting Trade Votes,real,real,0.058,real
+7635,U.S. LAWMAKERS RAISE PRIVACY CONCERNS OVER NEW HACKING RULES,fake,fake,0.5641,fake
+8268,Investors Intelligence Says Here Is The Key To A Turnaround In Gold & Silver!,fake,fake,0.9503,fake
+1633,Jeb Bush gave this black community a charter school. Then he moved on.,real,real,0.0839,real
+4608,How the swing voter went extinct,real,real,0.1582,real
+9919,Disgraced Hedge Fund Manager Focuses on Aiding Veterans,fake,fake,0.7606,fake
+3930,Phyllis Schlafly: Campus sex assault is on the rise because too many women go to college,real,fake,0.6108,fake
+7090,Discrimination and Condemnation: Australia’s War on Boat People,fake,fake,0.674,fake
+4845,Clinton's 'deplorables' slip: 2012 campaign hints it's not a game-changer (+video),real,real,0.1219,real
+3761,Source: Baltimore mayor ordered police to stand down,real,real,0.0864,real
+1358,Why the Iowa caucuses have such a massive impact on the presidential race,real,real,0.0169,real
+9513,Renowned Harvard Psychologist Says ADHD is Largely a Fraud,fake,fake,0.8042,fake
+9977,Two Points About the Hillary Clinton Email Fiasco,fake,fake,0.7711,fake
+2278,Ark. governor won't sign 'religious freedom' bill as is,real,real,0.0793,real
+9713,Polls Tighten: Trump Gains 2.7 Percent In Poll Average In Two Weeks,fake,fake,0.9909,fake
+5558,"Modi effect: Facebook to abolish fake troll accounts, users can transfer content till 31st Dec",fake,fake,0.9193,fake
+1078,Ben Carson’s Camp Plots Vice Presidential Bid,real,real,0.2868,real
+2787,"Obama to keep 5,500 US troops in Afghanistan beyond 2016",real,real,0.0368,real
+1510,2016's first GOP debate: Six things to look for in Charleston,real,real,0.0425,real
+6180,"The Clinton Syndrome, Part 2: Can Hillary Escape This Time?",fake,fake,0.9415,fake
+1575,Donald Trump’s dangerously circular logic,real,real,0.2473,real
+2192,"Aiming to break ISIS, dollar by dollar",real,real,0.1849,real
+4458,Facebook Isn’t Just Making Us Less Partisan. It’s Making Us Less Politically Engaged.,real,real,0.2936,real
+2913,"Gen. Petraeus: Biggest threat to Iraq's stability is Iran-backed militias, not ISIS",real,real,0.1383,real
+3418,A Hindu Justice? Why Religion Matters for the High Court,real,real,0.0945,real
+9377,VIDEO : FBI SOURCES SAY INDICTMENT LIKELY FOR CLINTON – TruthFeed,fake,fake,0.9265,fake
+948,Democratic debate: Is Clinton or Sanders the real New Yorker? (+video),real,real,0.0723,real
+7573,"Donald Trump promises to pardon Snowden, Assange, and Manning",fake,fake,0.773,fake
+1678,Republican debate: Six things to watch,real,real,0.0033,real
+5517,How to Support Standing Rock and Confront What It Means to Live on Stolen Land,fake,fake,0.9087,fake
+8792,For People Who Are Worried About Druckenmiller Selling His Gold…,fake,fake,0.8998,fake
+1753,Carly Fiorina swipes at Trump: ‘Look at this face.’,real,real,0.1371,real
+6997,HAPPENING: FBI Reopens Case Against Aggro Granny After New Emails Discovered!,fake,fake,0.8626,fake
+3386,Kerry orders State Department review of records retention amid Clinton email controversy,real,real,0.0812,real
+9065,Would A Trump Presidency Make SJWs EVEN MORE Aggressive–And Is Secession The Answer?,fake,fake,0.8601,fake
+7035,Terror Tots: We Must Prepare for the Child-Fighters of ISIS,fake,fake,0.888,fake
+6026,"Whether Clinton or Trump, Tensions Will Escalate with China and Russia Under Next U.S. President",fake,fake,0.677,fake
+9672,"We Came, We Saw, He Died: How Gaddafi Was Hunted And Ruthlessly Killed",fake,fake,0.7944,fake
+4206,"On policies, Ted Cruz shifts his stance to suit a fractured GOP",real,real,0.0063,real
+4461,Political pundits talk polarization at Sanford School Tuesday,real,real,0.0865,real
+10116,"Trump Tells GOP Rally In Jerusalem He’ll ‘Make Israel, U.S. Safe Again’",fake,real,0.4432,real
+8331,"Florida Voters Approve Medical Marijuana, Reject Federal Prohibition",fake,fake,0.7759,fake
+4882,Gary Johnson snags newspaper endorsement,real,real,0.1325,real
+6147,Man uses Trump victory as excuse to call ex-girlfriend,fake,fake,0.9287,fake
+9354,The Clinton FBI Investigation Just Got Real,fake,fake,0.894,fake
+3819,Obama digs in on plan to close Guantanamo prison camp,real,real,0.0109,real
+1039,"We must smash the Clinton machine: Democratic elites and the media sold out to Hillary this time, but change is coming",real,real,0.0643,real
+4115,Why Congress Doesn't Really Worry About What Most Americans Think,real,real,0.051,real
+6217,"Leaked: Podesta's Satanic ""Spirit Cooking"" Dinner. Distrubing Stuff Beyond Belief!",fake,fake,0.993,fake
+3926,"Rolling Stone debacle shows how hard, and needed, sex assault reporting is (+video)",real,real,0.3632,real
+6698,The circus of liars - America's three rings of evil clowns,fake,fake,0.7942,fake
+6973,NATO calls for more troops for face-off against Putin,fake,fake,0.8953,fake
+9028,Homeless man looking a bit down today for some reason,fake,fake,0.8045,fake
+5515,How To Lower Blood Pressure Naturally,fake,fake,0.9282,fake
+5538,New Lunar Craters Mystery | Space News,fake,fake,0.9781,fake
+5305,GOP Senator Silences the Entire Room With Remark About War Hero Opponent's Heritage at Debate,fake,fake,0.7973,fake
+944,The GOP would unite against Trump at its own peril,real,real,0.2405,real
+2362,Hillary Clinton’s push on gun control marks a shift in presidential politics,real,real,0.0122,real
+9987,“My Trampoline Addiction Hell” Buster The Boxer Tells All,fake,fake,0.8435,fake
+10361,A Christmas Story / There Is No Better Purpose Than To Serve Others.,fake,fake,0.6774,fake
+7364,Trump Suffers Bizarre Memory Disorder: Says He Always Opposed Obamacare (VIDEO),fake,fake,0.6925,fake
+4477,"A GOP Weekend, Courtesy Of The Koch Network And Citizens United",real,real,0.0929,real
+1191,"Sanders, Republican governors eye comeback in New Hampshire primary",real,real,0.0041,real
+6464,SHAMEFUL: Weather Channel Using Children In New Video To Promote Climate Change Hoax,fake,fake,0.9256,fake
+2593,Netanyahu warns supporters he may lose in Tuesday’s election,real,real,0.0571,real
+10179,BRICS Countries to Invest $500 Million in Russian Gold Deposit - Kira Egorova,fake,fake,0.8764,fake
+3562,2 gunmen killed following deadly Tunisian museum attack that left 21 dead,real,real,0.0794,real
+1054,What Hillary Clinton Needs to Tell Voters Who Don’t Want to Have a Beer With Her,real,real,0.3965,real
+6852,Comey Bias Exposed As FBI Boss Refused To Call Out Russians For Hacking Before Election,fake,fake,0.9608,fake
+4643,Clinton Camp Tries to Deflect Suspicion as FBI Reopens Email Case,real,fake,0.8308,fake
+10456,Comment on Wikileaks: Bill Clinton BOASTS of Hillary’s ‘Working Relationship’ with Muslim Brotherhood by toddyo1935,fake,fake,0.8361,fake
+5228,Steve Case: Why I’m voting for Hillary Clinton,real,real,0.2141,real
+2105,How climate change is spawning a new view of conservation,real,real,0.4865,real
+394,DNC Chair won't run for Senate in 2016,real,real,0.0977,real
+2770,Sinjar: Kurds try to retake key Iraqi town from ISIS,real,real,0.2433,real
+2758,Backstory: Behind the terror takedown,real,real,0.0772,real
+5184,"Juan Williams: My bets on Trump, Clinton vice presidential picks",real,real,0.0325,real
+4440,"Saudi Arabia, Egypt to Invade Yemen",real,fake,0.5333,fake
+2571,The best evidence yet that Republicans won't do anything on immigration in 2015,real,real,0.1393,real
+3379,Reported two-month gap in Clinton emails coincides with escalating Libya violence,real,real,0.1669,real
+2706,What Brian Williams’s Chopper Whopper Says About Modern News Media,real,real,0.3846,real
+2082,COP21: 'Never have the stakes been so high',real,real,0.1162,real
+1628,Democratic debate: 6 takeaways,real,real,0.0266,real
+4327,Donald Trump’s campaign of terror: How a billionaire channeled his authoritarian rage — and soared to the top of the polls,real,real,0.276,real
+3515,"Bomb maker linked to Paris attack died in Brussels airport bombing, sources tell",real,real,0.1119,real
+10222,Obama Talks About HIMSELF 207 Times In Speeches Supposedly About Hillary,fake,fake,0.785,fake
+5469,Security Politics and the Closing of the Open Society,fake,fake,0.9185,fake
+5753,SHOCK VIDEO : Hillary Needs Help Climbing ONE SINGLE STEP in Florida – TruthFeed,fake,fake,0.9912,fake
+8896,‘Anti-Establishment’ Trump Plans to Appoint Goldman Sachs and George Soros Insiders,fake,fake,0.719,fake
+3507,Search continues for wreckage from EgyptAir flight as officials probe links to terror,real,real,0.0484,real
+3627,World's newspapers react to 'Hebdo' attack,real,real,0.4264,real
+1698,Donald Trump plots his second act,real,real,0.0168,real
+7922,OFF TOPIC: Unlike Muslims…horses actually do have a sense of humor,fake,fake,0.9398,fake
+9063,Must Watch: When People Laughed At Donald Trump And Anyone Who Said He Would Win,fake,fake,0.8315,fake
+8089,Clinton Snaps as Bernie and Trump Supporters Join Forces to Disrupt Rally,fake,fake,0.9457,fake
+1609,Carly’s momentum keeps growing,real,real,0.0156,real
+9885,Officials State New Clinton Emails Discovered as Part of Anthony Weiner ‘Sexting’ Investigation,fake,fake,0.8854,fake
+5580,Ex-Assistant FBI Director: Clintons Are a Crime Family,fake,fake,0.9448,fake
+8386,Reductress » This Little Girl’s Mind-Blowing Protest Speech Is Everything Her Mother Told Her to Say,fake,fake,0.7106,fake
+10016,"“We won, you lost, get over it” Brexiters told outside High Court",fake,fake,0.9385,fake
+21,OPINION: Both sides of abortion debate need to talk more honestly,real,real,0.3389,real
+3585,Ukraine wants UN to label Russia as a sponsor of terrorism,real,real,0.4175,real
+4854,Black Millennials: Don’t Help Donald Trump,real,real,0.3235,real
+3037,This astonishing chart shows how moderate Republicans are an endangered species,real,real,0.0949,real
+3030,Three reasons political polarization is here to stay,real,real,0.0646,real
+6081,"The David Duke Show: The State of the Campaign, the Synagogue of Satan",fake,fake,0.9039,fake
+10463,"‘Go Back to Where You Claim Home,’ Kansas Lawmaker Tells Protester",fake,fake,0.7394,fake
+3973,Possible suicide vest found in Paris suburb,real,real,0.1096,real
+5052,"To nominate Clinton, it takes a village",real,real,0.0842,real
+6401,"They Said What?!: Find Out What Paul Krugman, Aretha Franklin, And Willie Nelson Have To Say",fake,fake,0.8231,fake
+9515,Non-GMO 'crop circles' showing up in corn fields in Nebraska,fake,fake,0.8901,fake
+8338,BECK: COMEY LETTER ‘ONE OF THE MOST IRRESPONSIBLE THINGS TO EVER HAPPEN’,fake,fake,0.8976,fake
+6606,Twenty Years of a Dictatorial Democracy     : Information,fake,real,0.4026,real
+9934,Susan Rice: U.S. Must Integrate LGBT Rights into Gov’t and Foreign Policy,fake,fake,0.5287,fake
+7360,Donald Trump and the Equilibrium to Come | New Eastern Outlook,fake,fake,0.9219,fake
+8777,Israel snubs UNESCO’s Temple Mount resolution with ancient Jerusalem papyrus,fake,fake,0.9663,fake
+4179,"Hillary supporters: We're excited, too, but also practical",real,real,0.0934,real
+3514,Belgian police hunting 2 mystery bombers believed to have survived Brussels attacks,real,real,0.1092,real
+5958,Trump Won’t Mention That Bush & Cheney Deleted 22 Million Emails,fake,fake,0.5119,real
+7129,Number of the week: How long until Russia can end its oil dependence?,fake,fake,0.6981,fake
+6014,Hillary Clinton has a deep commitment.,fake,fake,0.8077,fake
+2521,"Homeland Security Chief Says 30,000 Will Be Furloughed If Department Shuts Down",real,fake,0.5203,fake
+9252,UFO over the East Valley here in AZ last night.,fake,fake,0.9219,fake
+8346,Assange tells the sordid truth about the US elections,fake,fake,0.9148,fake
+7703,Globalist Soros Pours Money Into Manipulating U.S. Elections,fake,fake,0.8614,fake
+4692,For the Record's week in review: Trump's list of accusers grows,real,real,0.2134,real
+49,"Bush slashes campaign budget, refocuses on key primary states",real,real,0.0278,real
+3430,Obama has rare parliamentary window to make recess appointment to succeed Scalia,real,real,0.0863,real
+5164,Donald Trump's Super Pac backers worry candidate's errors are piling up,real,real,0.0644,real
+3666,San Bernardino massacre: A horror that affects us all,real,real,0.2888,real
+8041,"According to this college prof, canoes are symbol of cultural appropriation",fake,fake,0.877,fake
+4931,Libertarians hope rallies and ads can nudge them into the presidential debates,real,real,0.0273,real
+7639,Remember This When You Talk About Standing Rock,fake,fake,0.8558,fake
+9031,"Russian Report Warns: American Revolution Has Now Begun, May Last Entire Decade",fake,fake,0.9236,fake
+4509,"Anti-terrorism crackdowns may have spurred attackers, Belgian prosecutor says",real,real,0.057,real
+6568,How The Elites Are Using “Divide And Rule” To Control Us,fake,fake,0.9075,fake
+1635,The 17-year story behind Marco Rubio’s cut-down of Jeb Bush,real,real,0.0378,real
+6132,#BoycottComedian…ROBERT DENIRO Wanted “To Punch Trump In The Face”…Supports Anti-Trump Rioters…Now Wants Americans To Support His New Movie [VIDEO],fake,fake,0.7602,fake
+5934,Yemeni forces fire ballistic missile at Saudi Arabia’s Jeddah airport,fake,fake,0.8927,fake
+5158,George Will: Trump's judge comments prompted exit from GOP,real,real,0.0284,real
+1802,"Plutocrats love Jeb, but voters don’t: Bush’s “electability” argument is getting even weaker",real,real,0.1056,real
+3842,Obama delivers emotional eulogy for Beau Biden,real,real,0.1392,real
+6047,YIKES! Megyn Kelly Receives RUDE AWAKENING- Reminded She’s REPLACEABLE!,fake,real,0.2799,real
+7825,Holding the Light: Visualizing the Future,fake,fake,0.9241,fake
+8191,"Hillary is So Unpopular, She Has to Pay Off Youth Voters and Fabricate Her Rallies",fake,fake,0.9115,fake
+3954,Putin Says Will Not Abandon Russians in Ukraine to Nationalists,real,fake,0.5596,fake
+2282,The new argument against gay equality: Same-sex marriage kills,real,real,0.0772,real
+6841,8 classic football banners of our time,fake,fake,0.8943,fake
+4933,Where is Gary Johnson?,real,real,0.0116,real
+2733,"George Stephanopoulos, Brian Williams and the media’s sinking reputation",real,real,0.0898,real
+7877,Breaking: Ivanka Trump Makes Tragic Announcement Both Donald Trump and Supporters Are Shocked (Video) | Prophecy,fake,fake,0.5544,fake
+7246,15 Civilians Killed In Single US Airstrike Have Been Identified,fake,fake,0.5364,fake
+1953,"Jeb Bush previews 2016 run, promising ‘adult conversations’ on big issues",real,real,0.0149,real
+5412,Hillary leads Trump in dead fetuses and dead people,fake,fake,0.9677,fake
+6934,America’s Streets Will Run With Blood- Mike Adams,fake,fake,0.9077,fake
+161,Congress likely to blow budget deadline,real,fake,0.6641,fake
+5841,#muschniwogdowis of the day: business as usual.,fake,fake,0.8498,fake
+2777,Obama makes the right call to tough it out in Afghanistan,real,real,0.1955,real
+7789,Understanding Propaganda - The Art Of Distraction And Disinformation,fake,fake,0.9311,fake
+5540,ISIS applies chlorine in Aleppo,fake,fake,0.8486,fake
+6314,Russia reveals chilling first images of super-nuke ‘Satan 2’ which has ‘power to devastate area size of Texas’,fake,fake,0.9583,fake
+2533,Ted Cruz Says GOP Leaders Planned To Cave On Immigration All Along,real,real,0.0988,real
+8753,Why NATO is put on war footing against Russia,fake,fake,0.9496,fake
+4913,"Trump Campaign Bombs in Virginia, Again",real,real,0.102,real
+6630,FOX: Latinos Are Already CRUSHING Trump At The Polls,fake,real,0.2902,real
+5039,Trump vs. Clinton Is the 1980s vs. the 1990s,real,real,0.0378,real
+4930,Trump and advisers remain split on how far to move toward the middle,real,real,0.0233,real
+7578,Re: Schools All Over America Are Closing On Election Day Due To Fears Of Violence,fake,fake,0.8903,fake
+9181,Tomb Opened Where ‘Jesus was Resurrected After Crucifixion For The First Time…’,fake,fake,0.8103,fake
+3241,AP Interview: Santorum Undecided About 2016 Bid,real,real,0.0141,real
+4245,Hillary’s inevitability lie: Why the media and party elites are rushing to nominate the weakest candidate,real,real,0.0804,real
+8781,CodeSOD: The Wisdom of the Ancients,fake,fake,0.8882,fake
+3816,Obama vetoes GOP attempt to repeal Obamacare,real,real,0.0697,real
+8943,Christ and the Sufi : A Parable of Perfection,fake,fake,0.7911,fake
+3233,Cruz Says Fate of Homeland Security in GOP Leadership’s Hands,real,real,0.1631,real
+7176,"The Email Mess, Comey’s quandary and the expanding brawl in Washington",fake,fake,0.9562,fake
+8372,Nation’s Top Lawyers Have Had Enough Of Trump (TWEETS),fake,fake,0.9127,fake
+2201,Iran nuclear deal: why White House rules foreign policy,real,real,0.0428,real
+3227,Boehner allies downplay GOP rifts,real,real,0.0087,real
+7863,Hacking Accusations Against Russia Are Sign of Washington's Desperation,fake,fake,0.8683,fake
+3503,Obama on future of terror after bin Laden raid,real,real,0.0574,real
+362,"Defense Secretary Carter endorses 3-year timeline in Obama anti-ISIS plan, backs off criticism",real,real,0.0371,real
+2815,The Latest On Iran Deal: Obama Says Deal Provides New Way Forward,real,real,0.04,real
+2729,Bill O’Reilly’s humiliating bust: Does Fox News have guts to suspend its own serial exaggerator?,real,fake,0.5277,fake
+4599,Exclusive Clinton op-ed: I'll look for common ground,real,real,0.2571,real
+4491,U.S. Flag Flies Over Embassy In Cuba For First Time In 54 Years,real,real,0.2814,real
+7072,Will Hillary Select Her Own Prosecutors?,fake,fake,0.9772,fake
+1136,Primary election: What to watch on Super Tuesday 2,real,real,0.0265,real
+10096,Comment on You’re Being Fooled: The Problem With ‘Alternative’ News Websites by Web Credibility | Site Title,fake,fake,0.9378,fake
+10546,Hillary Clintons election fraud finally exposed. California stolen from Bernie Sanders!,fake,fake,0.9693,fake
+1042,The big question about Hillary Clinton: What if the FBI is onto her?,real,fake,0.53,real
+1741,Hillary Clinton and Bernie Sanders = lecture vs. rock concert,real,real,0.3168,real
+825,"Done Deal? Clinton, Trump Shift to General Election after Big Wins",real,real,0.0492,real
+2199,McCain: Trump doesn't understand Syria,real,real,0.2809,real
+6917,7 Ways To Prepare For An Economic Crisis,fake,fake,0.7304,fake
+2887,The Fantasy of a Better Iran Deal,real,real,0.2539,real
+10447,Comment on An ex-police Sergent tells how and why you should fight ALL speeding fines by Sinead,fake,fake,0.8703,fake
+10269,Jesus Christ’s ‘Burial Slab’ Uncovered During Restoration,fake,fake,0.9062,fake
+1813,Rick Perry drops out of 2016 presidential race,real,real,0.0089,real
+8161,Limbaugh: Democrats would 'destroy Jesus Christ',fake,fake,0.5165,fake
+1371,This is why Trump was smart to avoid her: Megyn Kelly just crushed the GOP debate,real,real,0.1106,real
+7287,The Mystery Behind The Missing Capstone Of The Great Pyramid!,fake,fake,0.9262,fake
+2502,Appeals court rules against Obama’s immigration plan,real,real,0.0334,real
+9837,Solar Winds Spur Geomagnetic Storm That May Affect Power,fake,fake,0.9647,fake
+5585,Links 11/11/16,fake,fake,0.6227,fake
+6894,"Voters in Arkansas, North Dakota Legalize Medical Marijuana Despite Federal Prohibition",fake,fake,0.8301,fake
+4974,"Eric Trump: Dad's Campaign To Focus On, Fix Inner-City Education",real,real,0.2055,real
+4799,Clinton puts Trump on defense at first debate,real,real,0.0302,real
+2051,"Parsing Biden's words: If Hillary runs, he won't - Politics.com",real,real,0.0461,real
+6738,Even Doctors Are Surprised: This Recipe Renews The Knees And Joints!,fake,fake,0.9161,fake
+7519,Bank of Canada Commentary Whipsaws Loonie,fake,fake,0.7835,fake
+5426,"EVIL HILLARY SUPPORTERS Yell ""F*ck Trump""…Burn Truck Of Daddy Fishing With 2 Yr Son Over Of Trump Bumper-Stickers [VIDEO] » 100percentfedUp.com",fake,fake,0.8287,fake
+7268,Former US Attorney for DC: New Hillary Email Probe Was Result of ‘Revolt’ Inside FBI,fake,fake,0.9267,fake
+376,US election 2016: Bernie Sanders' and Hillary Clinton's policies compared,real,real,0.2048,real
+7349,Sean Hannity interviewing Mike Pence about Obama’s claims on election fraud. Mr. Trump has recommended everyone watch this clip.,fake,fake,0.977,fake
+8257,HERE THEY GO AGAIN! Muslims trying to claim that the Hebrew-language Dead Sea Scrolls are Arab Muslim in origin,fake,fake,0.9276,fake
+5542,Russia stops shipping Soyuz space rockets to France,fake,fake,0.9208,fake
+6263,DNC To Sue Trump For Telling Truth: Trump Admits Everything Is A Lie,fake,fake,0.9381,fake
+9106,DEVELOPING: FBI Reopens Investigation into Clinton Emails After New ‘Pertinent’ Evidence Discovered,fake,fake,0.8294,fake
+9762,Comment on Award Winning American Journalist Exposes The True Origin Of ISIS & The “War On Terror” by HILLARY CLINTON’S TIES TO ISIS SUPPORTERS | osmanisnin,fake,fake,0.886,fake
+6964,Project Veritas: Scott Foval Reveals Who Was Really Behind the Romney 47% Video,fake,fake,0.718,fake
+5732,7 Halloween Treats That Trick Children Into Cleaning,fake,fake,0.9411,fake
+2464,Christie is wrong. Vaccination is not a personal decision. It's a social obligation.,real,real,0.3414,real
+2774,"Kerry: World leaders take step to end Syria war and spreading terror concerns, but disagreements persist",real,real,0.113,real
+5738,"‘Chairman Cash’ – John Podesta is Paid $7,000 a Month by Foundation Run by Banker With Ties to Financial Crisis",fake,real,0.4681,real
+5069,Did Bernie Sanders seal deal for Clinton?,real,real,0.0622,real
+9480,Saudi Arabia Should Continue to Seek New Revenue Sources - IMF,fake,fake,0.818,fake
+7159,Life: Lucky Break: This Teen Boy Just Got Another 4 Years To Plan His Viral Coming-Out Video,fake,fake,0.7199,fake
+3220,Republicans Are Now Seen As The More Extreme Party,real,real,0.2032,real
+287,"House report: Cash-strapped IRS prioritized bonuses, union activity over helping taxpayers",real,real,0.2654,real
+6599,"Genius Kid Trolled White House Halloween Party, Idiot Obama Didn’t Notice",fake,fake,0.9597,fake
+1343,5 takeaways from the Republican debate,real,real,0.0043,real
+6767,‘Arab Spring’ and the Washington-Brussels-Riyadh Axis,fake,fake,0.9579,fake
+6690,Iraq bans alcohol,fake,fake,0.9717,fake
+5273,VP vetting? Trump meets with Sen. Joni Ernst,real,real,0.0282,real
+3512,Brothers ID'd as suicide bombers in Belgium,real,real,0.0655,real
+2283,Marco Rubio doesn’t think sexual orientation is a choice but wants states to decide marriage,real,real,0.0722,real
+291,John Boehner and the failure to live up to conservative principles,real,real,0.184,real
+10021,If You Have One Of These Old VHS Tapes It May Be Worth Over $1000,fake,fake,0.878,fake
+8533,Re: WOW! What Josh Earnest admitted about Obamacare is stunning (because it’s true),fake,fake,0.9756,fake
+9692,Clinton Network Concerned About Teneo’s Consulting Behavior,fake,fake,0.8042,fake
+2756,Can Israelis And Palestinians Change Their Minds?,real,real,0.4528,real
+186,So That Happened: Did Obama Forget That The GOP Runs Congress?,real,fake,0.5442,fake
+640,Elizabeth Warren's speech attacking Donald Trump made a bigger argument about Republicans,real,real,0.0891,real
+7866,Planet nine might be pulling our solar system out of alignment,fake,fake,0.8887,fake
+2841,Iran takes hard stance on key provisions in nuke deal,real,real,0.0471,real
+1060,Mr. Trump goes to Washington: The surreal spectacle of a know-nothing GOP frontrunner,real,real,0.1063,real
+5901,BREAKING: Donald Trump Says He’s Going to Deport Up To 3 Million Immigrants Immediately,fake,real,0.3474,real
+9752,Russia suggests joint engineering troops’ drills with India,fake,fake,0.9594,fake
+1045,Takeaways from the GOP town hall,real,real,0.0141,real
+6844,Behind Hillary’s DISGUSTING Plot To Sabotage Bernie’s Campaign,fake,fake,0.7019,fake
+9364,Michael Moore: Joe Blow Will Vote Trump As “Ultimate F–– You to the Elite… A Human Molotov Cocktail”,fake,fake,0.9166,fake
+1201,"After strong debate, Christie, Bush resume attack on Rubio",real,real,0.0062,real
+3524,Enrique Marquez: I got rifles for San Bernardino killer,real,real,0.126,real
+2548,Immigration Puzzle Confounds Republican 2016 Field,real,real,0.3771,real
+3055,"If you use Facebook to get your news, please — for the love of democracy — read this first",real,real,0.4204,real
+3324,Hillary Clinton apologizes for e-mail system: ‘I take responsibility’,real,real,0.0793,real
+968,"Sanders sweeps in Alaska, Hawaii, Washington, but too little too late?",real,real,0.0068,real
+5548,"Millennials ‘Search for Truth’ on Election but Distrust Media, Intelligence Firm Reports",fake,fake,0.5457,fake
+1645,"Here’s Hillary Clinton’s big 2016 challenge, in one chart",real,real,0.06,real
+7744,Lavrov and Kerry discuss Syrian settlement,fake,fake,0.8818,fake
+3135,Gay marriage ruling leaves debate about religious liberty wide open,real,real,0.032,real
+3128,Pope calls on Catholics to shelter Europe's migrants,real,real,0.3397,real
+3603,Police Arrest 12 Suspected Of Helping Paris Gunmen,real,real,0.0945,real
+7900,Duterte Pulls a 180: China to Build Fake Islands Right Off Philippine Coast,fake,fake,0.7115,fake
+45,Hillary Clinton shatters $100M fundraising goal,real,real,0.1158,real
+5770,Hate Speech as a Weapon: Reporters Are Charged for Covering Disturbances,fake,fake,0.8281,fake
+2042,How Jeb Bush can avoid being the Jon Huntsman of 2016,real,real,0.0517,real
+7887,"Project Veritas 4: Robert Creamer's Illegal $20,000 Foreign Wire Transfer Caught On Tape | RedFlag News",fake,fake,0.6171,fake
+3802,5 key questions about shutting down Gitmo,real,real,0.164,real
+6115,Did You Notice Anything Different In The MSM Lately?,fake,fake,0.9417,fake
+9644,Iran’s Zarif to hold talks with Russia’s Lavrov on Syria in Moscow,fake,fake,0.5545,fake
+788,Why Hillary Clinton wins even when she loses,real,real,0.4383,real
+2437,It's National Health Care Decisions Day: Who will you designate?,real,fake,0.6613,fake
+10472,“Honor Our Immigrant Veterans” Replayed,fake,fake,0.9713,fake
+4050,"US pullout from Yemen eases pressure on Al Qaeda, lawmakers warn",real,real,0.0452,real
+3706,"From victims’ families, forgiveness for accused Charleston gunman Dylann Roof",real,real,0.028,real
+897,Poll: Trump Reaches 50 Percent Support Nationally for the First Time,real,real,0.1144,real
+5649,Travel: Conor McGregor’s Guide To New York,fake,fake,0.7178,fake
+5028,Donald Trump Pushes Republican Party to Its Breaking Point,real,real,0.0169,real
+6440,Corporate Army smashes Dakota barbarians near lucrative pipeline,fake,fake,0.922,fake
+3980,Mali: At least 20 dead after gunmen storm luxury hotel in capital,real,real,0.2144,real

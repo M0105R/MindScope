@@ -1,0 +1,17 @@
+model,example,statement,mean_KL_divergence,fidelity_score,reliable,html
+distilbert,ex0,U.S. Rep. Lloyd Doggett is the most liberal man in the United States Congress.,0.029815232260045763,0.7550563923576122,False,distilbert_ex0.html
+distilbert,ex1,Says Houstons 18th congressional district has been gentrified and is home to more Anglos than African Americans.,0.01048542487804364,0.87010044665131,False,distilbert_ex1.html
+distilbert,ex2,"""Medicare began as a public option and now holds 97 percent of the market share.""",0.006605406682868857,0.9222626492426819,True,distilbert_ex2.html
+distilbert,ex3,"In 1990, the U.S. led the world in the percentage of 25-34 year olds with college degrees. Today we are in 12th place.",0.014094171638630654,0.9450315513505491,False,distilbert_ex3.html
+distilbert,ex4,Felony crimes in the city of Atlanta are the lowest they have been since 1969.,0.00722565579131979,0.8887543537791209,False,distilbert_ex4.html
+distilbert,ex5,ACORN could get up to $8.5 billion more tax dollars despite being under investigation for voter registration fraud in a dozen states.,0.006507086688393474,0.957628375442354,True,distilbert_ex5.html
+distilbert,a6_0,The Obama administration is refusing to directly arm the Kurds.,0.006675839495398093,1.0,True,distilbert_a6_0.html
+distilbert,a6_1,"More than 1,000 American soldiers have lost their lives in Afghanistan in the last 27 months. This is more than the combined total of the nine years before.",0.008770621628259232,0.9733148215586517,True,distilbert_a6_1.html
+bilstm,ex0,U.S. Rep. Lloyd Doggett is the most liberal man in the United States Congress.,0.011366814533120743,0.8031880124189731,False,bilstm_ex0.html
+bilstm,ex1,Says Houstons 18th congressional district has been gentrified and is home to more Anglos than African Americans.,0.008573051282420632,0.9435781827179612,True,bilstm_ex1.html
+bilstm,ex2,"""Medicare began as a public option and now holds 97 percent of the market share.""",0.003974544875414304,0.9530747866785443,True,bilstm_ex2.html
+bilstm,ex3,"In 1990, the U.S. led the world in the percentage of 25-34 year olds with college degrees. Today we are in 12th place.",0.019262309190815837,0.9838607714999614,False,bilstm_ex3.html
+bilstm,ex4,Felony crimes in the city of Atlanta are the lowest they have been since 1969.,0.00425331987106418,0.934408635658507,True,bilstm_ex4.html
+bilstm,ex5,ACORN could get up to $8.5 billion more tax dollars despite being under investigation for voter registration fraud in a dozen states.,0.00579402883616322,0.9363445537394232,True,bilstm_ex5.html
+bilstm,a6_0,The Obama administration is refusing to directly arm the Kurds.,0.011573347454978167,0.8396453057692538,False,bilstm_a6_0.html
+bilstm,a6_1,"More than 1,000 American soldiers have lost their lives in Afghanistan in the last 27 months. This is more than the combined total of the nine years before.",0.006437729036993961,0.9777449128485889,True,bilstm_a6_1.html

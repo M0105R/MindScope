@@ -15,11 +15,16 @@ jupyter notebook notebooks/01_data_and_classical_baselines.ipynb   # run all cel
 | Path | Content | Part |
 |---|---|---|
 | `notebooks/01_data_and_classical_baselines.ipynb` | Exploration, preprocessing ablation, classical models, metadata, cross-dataset test | A1, A2, A3 |
+| `src/person2_models.py` | Loads the BiLSTM and DistilBERT for LIME and ELI5 | B |
 | `src/common.py` | Shared functions (evaluation, labels, near-duplicates) | all |
 | `data/processed/` | Clean splits of LIAR and the article dataset (not in Git: created by notebook 01) | all |
 | `models/`, `results/`, `figures/` | Saved models, tables and graphs | all |
-| to add: `notebooks/02_...` | Static embeddings, transformer, robustness, error analysis | A4 to A6 |
-| to add: `notebooks/03_...` | LIME and ELI5 exercises | B |
+| `notebooks/02a_bilstm_glove.ipynb` | BiLSTM with GloVe embeddings, LIAR and articles | A4 |
+| `notebooks/02b_distilbert.ipynb` | DistilBERT fine-tuning (GPU needed), model comparison | A5 |
+| to add | Robustness tests, error analysis | A6 |
+| `notebooks/03_xai.ipynb` | LIME reliability (B1), ELI5 global/local, shortcuts, black-box fidelity, metadata, cross-dataset | B1, B3 |
+| `src/xai/` + `results/xai/` + `figures/xai/` | Reproducible XAI scripts and saved tables, HTML explanations and figures | B1, B3 |
+| `RESULTS_XAI.md` | Concise Person 3 XAI findings and faithfulness/stability tables | B1, B3 |
 
 Labels everywhere: `real` (true, mostly-true, half-true) and `fake` (barely-true, false, pants-fire).
 
@@ -33,6 +38,16 @@ Labels everywhere: `real` (true, mostly-true, half-true) and `fake` (barely-true
 | Articles, TF-IDF | 0.939 | 0.984 |
 | Trained on articles, tested on LIAR | 0.370 | 0.533 |
 | Trained on LIAR, tested on articles | 0.588 | 0.645 |
+
+### Neural models (test set, macro-F1)
+| Trained on, tested on | TF-IDF + Logistic Regression | BiLSTM + GloVe | DistilBERT |
+|---|---|---|---|
+| LIAR, LIAR (neural models: mean of 3 seeds) | 0.616 | 0.603 | 0.633 |
+| Articles, articles | 0.939 | 0.939 | 0.973 |
+| Articles, LIAR | 0.370 | 0.520 | 0.538 |
+| LIAR, articles | 0.588 | 0.630 | 0.586 |
+
+On LIAR the gain of DistilBERT over Logistic Regression is not statistically reliable (+0.016 for the saved model, 95% bootstrap interval -0.012 to +0.044). Details: `results/comparison_liar.csv`. Training times come from different machines (CPU and GPU) and are not directly comparable.
 
 ## Starting the XAI part
 ```python
@@ -58,6 +73,14 @@ r = permutation_importance(meta, valid, valid.label, scoring="f1_macro", n_repea
 print(pd.Series(r.importances_mean, valid.columns).sort_values(ascending=False).head(8))
 ```
 The SVM has no `predict_proba`, so LIME uses Logistic Regression. ELI5 works with both.
+
+## Person 3 XAI (complete)
+```bash
+jupyter notebook notebooks/03_xai.ipynb        # executed, all outputs saved
+# or regenerate every table / HTML / figure deterministically (seed 42):
+python src/xai/run_all.py
+```
+See `RESULTS_XAI.md` for the full write-up. `models/distilbert_liar/` (268 MB) and `data/` are excluded by `.gitignore` for GitHub; run notebook 01 to recreate `data/`, and share the DistilBERT checkpoint via Drive as noted in `START_HERE_PERSON_3.md`. All other models (including BiLSTM and classical pipelines) and every XAI artifact are included.
 
 ## Data sources
 LIAR: Wang (2017), ACL, research use only. Articles: `fake_or_real_news`, George McIntire.

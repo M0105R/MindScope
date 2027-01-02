@@ -1,0 +1,41 @@
+term,weight,direction,feature_rank
+2016,-6.49668243903375,towards fake,1
+october,-4.972582720363816,towards fake,2
+hillary,-3.540778516044646,towards fake,3
+election,-3.2220321641172545,towards fake,4
+november,-3.1873635568356082,towards fake,5
+article,-3.140774359826031,towards fake,6
+november 2016,-3.070873319333859,towards fake,7
+us,-2.993937378940164,towards fake,8
+the us,-2.917188350269562,towards fake,9
+share,-2.874149976842268,towards fake,10
+your,-2.5555680123334046,towards fake,11
+russia,-2.4739054555263604,towards fake,12
+wikileaks,-2.4599703127075547,towards fake,13
+source,-2.451023968480062,towards fake,14
+com,-2.3504922809732878,towards fake,15
+via,-2.3096264142553515,towards fake,16
+the election,-2.284742994585168,towards fake,17
+on october,-2.208957459043338,towards fake,18
+print,-2.1639656523872293,towards fake,19
+email,-2.152040992773202,towards fake,20
+said,4.116730622412459,towards real,1
+obama,2.9650685395818224,towards real,2
+republican,2.8981691106038476,towards real,3
+tuesday,2.7466602568601854,towards real,4
+cruz,2.736162895002353,towards real,5
+republicans,2.6594734430327347,towards real,6
+gop,2.630833080347484,towards real,7
+sen,2.6163198800790552,towards real,8
+fox news,2.6130094051871886,towards real,9
+conservative,2.572726031203107,towards real,10
+but,2.507644494041401,towards real,11
+debate,2.4876963153628333,towards real,12
+fox,2.472799972739022,towards real,13
+he said,2.471504403525245,towards real,14
+candidates,2.352495278219882,towards real,15
+state,2.282824200401295,towards real,16
+president,2.2681069021795617,towards real,17
+convention,2.2631018407885106,towards real,18
+sanders,2.227947591328575,towards real,19
+primary,2.168005604953868,towards real,20

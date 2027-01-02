@@ -1,0 +1,41 @@
+term,weight,direction,feature_rank
+obama,-1.780459708081692,towards fake,1
+wisconsin,-1.7502566201548553,towards fake,2
+obamacare,-1.67187593419474,towards fake,3
+rep,-1.5644483221807928,towards fake,4
+government,-1.3527411680452466,towards fake,5
+will,-1.3417024826429065,towards fake,6
+says,-1.2692540776366612,towards fake,7
+president,-1.2581471654831142,towards fake,8
+to,-1.2220774047056113,towards fake,9
+your,-1.1975781548038535,towards fake,10
+obamas,-1.1947035979067882,towards fake,11
+scott walker,-1.132898364694645,towards fake,12
+walker,-1.0972602791617592,towards fake,13
+has been,-1.0844210653557889,towards fake,14
+illegals,-1.064672296234072,towards fake,15
+group,-1.056287919491985,towards fake,16
+care,-1.0505578073559165,towards fake,17
+white,-1.024753510790741,towards fake,18
+be,-1.0147875389567607,towards fake,19
+muslim,-0.9708669855196069,towards fake,20
+than,2.634538172038923,towards real,1
+since,2.30651169289171,towards real,2
+percent,2.2290877179092425,towards real,3
+more,2.0693067635612485,towards real,4
+countries,1.8856966596404205,towards real,5
+day,1.798224079483147,towards real,6
+georgia,1.7854594961483041,towards real,7
+of,1.7080145077434175,towards real,8
+million,1.6860297585261268,towards real,9
+average,1.668648128475069,towards real,10
+debt,1.6098702040787198,towards real,11
+still,1.4716458513195179,towards real,12
+times,1.4661618762517834,towards real,13
+cut,1.4507500869895804,towards real,14
+and,1.436043611958186,towards real,15
+he,1.42621647182475,towards real,16
+000,1.4097816463945319,towards real,17
+more than,1.3628639891534868,towards real,18
+three,1.2976015313253944,towards real,19
+american,1.2378673011430752,towards real,20

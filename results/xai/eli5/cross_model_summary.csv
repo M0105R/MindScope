@@ -1,0 +1,3 @@
+pair,jaccard,shared
+LIAR word LR vs SVM,0.9047619047619048,95
+LIAR char LR vs SVM,0.9323671497584541,193

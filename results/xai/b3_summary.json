@@ -1,0 +1,199 @@
+{
+  "global_categories": {
+    "other": {
+      "towards fake": 1,
+      "towards real": 1
+    },
+    "source / artifact": {
+      "towards fake": 5,
+      "towards real": 0
+    },
+    "stylistic / formatting": {
+      "towards fake": 8,
+      "towards real": 17
+    },
+    "topical": {
+      "towards fake": 5,
+      "towards real": 2
+    },
+    "veracity / evidential": {
+      "towards fake": 1,
+      "towards real": 0
+    },
+    "total": {
+      "towards fake": 20,
+      "towards real": 20
+    }
+  },
+  "char_categories": {
+    "spacing / formatting": {
+      "towards fake": 9,
+      "towards real": 12
+    },
+    "word fragment": {
+      "towards fake": 11,
+      "towards real": 8
+    }
+  },
+  "cross_model": {
+    "word_jaccard": 0.9047619047619048,
+    "char_jaccard": 0.9323671497584541
+  },
+  "blackbox": {
+    "mean_kl": 0.01008841150899566,
+    "mean_score": 0.9177496094820933,
+    "reliable_share": 0.5625
+  },
+  "shortcut_masking": {
+    "mean_abs_delta": 0.006661666666666666,
+    "flip_rate": 0.0,
+    "by_shortcut": {
+      "mean_abs_delta": {
+        "lowercase": 0.0,
+        "no ! or ?": 0.0,
+        "no 'Says' prefix": 0.0115,
+        "no numbers": 0.0142,
+        "no punctuation": 0.0,
+        "numbers -> NUM": 0.0143
+      },
+      "flip_rate": {
+        "lowercase": 0.0,
+        "no ! or ?": 0.0,
+        "no 'Says' prefix": 0.0,
+        "no numbers": 0.0,
+        "no punctuation": 0.0,
+        "numbers -> NUM": 0.0
+      }
+    }
+  },
+  "metadata": {
+    "corrected_f1": 0.6429893862005397,
+    "published_f1": 0.7203043313180876,
+    "leakage_gain": 0.07731494511754788,
+    "grouped": [
+      {
+        "model": "corrected",
+        "group": "text (statement)",
+        "baseline_f1": 0.6429893862005397,
+        "mean_f1_drop": 0.06887169678418356,
+        "sd": 0.011010086605935028
+      },
+      {
+        "model": "corrected",
+        "group": "speaker",
+        "baseline_f1": 0.6429893862005397,
+        "mean_f1_drop": 0.02155792455965764,
+        "sd": 0.010245004316382025
+      },
+      {
+        "model": "corrected",
+        "group": "party",
+        "baseline_f1": 0.6429893862005397,
+        "mean_f1_drop": 0.006029606686913103,
+        "sd": 0.008318309463225582
+      },
+      {
+        "model": "corrected",
+        "group": "subject",
+        "baseline_f1": 0.6429893862005397,
+        "mean_f1_drop": 0.01614440736727789,
+        "sd": 0.007674748236399128
+      },
+      {
+        "model": "corrected",
+        "group": "credit history (5 corrected priors)",
+        "baseline_f1": 0.6429893862005397,
+        "mean_f1_drop": 0.015144868393273558,
+        "sd": 0.0073295296178218835
+      },
+      {
+        "model": "published (leakage)",
+        "group": "text (statement)",
+        "baseline_f1": 0.7203043313180876,
+        "mean_f1_drop": 0.0008539540164361536,
+        "sd": 0.002804887618681846
+      },
+      {
+        "model": "published (leakage)",
+        "group": "speaker",
+        "baseline_f1": 0.7203043313180876,
+        "mean_f1_drop": -0.0024585257407316653,
+        "sd": 0.003216504022553203
+      },
+      {
+        "model": "published (leakage)",
+        "group": "party",
+        "baseline_f1": 0.7203043313180876,
+        "mean_f1_drop": -0.0011791056946818478,
+        "sd": 0.004400063582463612
+      },
+      {
+        "model": "published (leakage)",
+        "group": "subject",
+        "baseline_f1": 0.7203043313180876,
+        "mean_f1_drop": 0.005328610560340974,
+        "sd": 0.003724929758587374
+      },
+      {
+        "model": "published (leakage)",
+        "group": "credit history (5 published counts, leakage)",
+        "baseline_f1": 0.7203043313180876,
+        "mean_f1_drop": 0.215384029981268,
+        "sd": 0.008504720547775728
+      }
+    ]
+  },
+  "cross_dataset": {
+    "jaccard_top30": 0.034482758620689655,
+    "f1": [
+      {
+        "trained_on": "LIAR",
+        "tested_on": "LIAR",
+        "model": "Logistic Regression",
+        "macro_f1": 0.6164149675327885
+      },
+      {
+        "trained_on": "LIAR",
+        "tested_on": "Articles",
+        "model": "Logistic Regression",
+        "macro_f1": 0.5883997204751922
+      },
+      {
+        "trained_on": "Articles",
+        "tested_on": "LIAR",
+        "model": "Logistic Regression",
+        "macro_f1": 0.37036698163428267
+      },
+      {
+        "trained_on": "Articles",
+        "tested_on": "Articles",
+        "model": "Logistic Regression",
+        "macro_f1": 0.9388792805257696
+      },
+      {
+        "trained_on": "LIAR",
+        "tested_on": "LIAR",
+        "model": "Linear SVM",
+        "macro_f1": 0.6188700173481481
+      },
+      {
+        "trained_on": "LIAR",
+        "tested_on": "Articles",
+        "model": "Linear SVM",
+        "macro_f1": 0.5855200409426106
+      },
+      {
+        "trained_on": "Articles",
+        "tested_on": "LIAR",
+        "model": "Linear SVM",
+        "macro_f1": 0.38332761456597275
+      },
+      {
+        "trained_on": "Articles",
+        "tested_on": "Articles",
+        "model": "Linear SVM",
+        "macro_f1": 0.9405772495755518
+      }
+    ]
+  }
+}

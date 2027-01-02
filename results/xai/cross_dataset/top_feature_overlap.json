@@ -1,0 +1,53 @@
+{
+  "jaccard_top30": 0.034482758620689655,
+  "shared": [
+    "obama",
+    "percent",
+    "president",
+    "your"
+  ],
+  "liar_only": [
+    "000",
+    "60",
+    "about the",
+    "america",
+    "american",
+    "and",
+    "average",
+    "away",
+    "be",
+    "benghazi",
+    "care",
+    "college",
+    "countries",
+    "cut",
+    "day",
+    "debt",
+    "dollar",
+    "ever",
+    "every",
+    "georgia"
+  ],
+  "articles_only": [
+    "2016",
+    "2016 by",
+    "advertisement",
+    "article",
+    "attacks",
+    "but",
+    "candidates",
+    "cnn",
+    "com",
+    "conservative",
+    "convention",
+    "cruz",
+    "debate",
+    "election",
+    "email",
+    "fox",
+    "fox news",
+    "friday",
+    "gop",
+    "he said"
+  ]
+}

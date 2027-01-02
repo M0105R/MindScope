@@ -1,0 +1,41 @@
+term,weight,direction,feature_rank
+car,-0.7167078470795972,towards fake,1
+care,-0.6491763378082093,towards fake,2
+bo,-0.6341137658804958,towards fake,3
+oc,-0.5761050862061123,towards fake,4
+ car,-0.559373520251839,towards fake,5
+ to ,-0.5322106238242443,towards fake,6
+ ca,-0.527736912128912,towards fake,7
+ama,-0.5260704376344575,towards fake,8
+ ob,-0.5053994152987575,towards fake,9
+ob,-0.4911771842893776,towards fake,10
+ab,-0.48757097924689025,towards fake,11
+er ,-0.4850462489751287,towards fake,12
+ver ,-0.4805985202823239,towards fake,13
+ oba,-0.4803452609639676,towards fake,14
+i ,-0.47887016348105477,towards fake,15
+obam,-0.47647549082230917,towards fake,16
+bama,-0.4598739903025827,towards fake,17
+oba,-0.45861948176881157,towards fake,18
+ k,-0.45671697126215327,towards fake,19
+a.,-0.4532906598925653,towards fake,20
+than,0.861176394144872,towards real,1
+han ,0.8573276931991054,towards real,2
+han,0.7903044577024629,towards real,3
+ 1,0.7471779626594374,towards real,4
+more,0.6634951344957228,towards real,5
+ mor,0.6076636558245445,towards real,6
+"."" ",0.6013988820328782,towards real,7
+".""",0.6013988820328782,towards real,8
+ he ,0.5980588369829464,towards real,9
+mor,0.5854105763391642,towards real,10
+ore ,0.576445656254482,towards real,11
+ of ,0.5508967445967028,towards real,12
+ince,0.5497255943778467,towards real,13
+""" ",0.54523156476022,towards real,14
+es ,0.540233095949872,towards real,15
+of ,0.5401777132210197,towards real,16
+ime,0.5381105759036686,towards real,17
+sinc,0.5321627154007814,towards real,18
+st ,0.5229576772351424,towards real,19
+ of,0.5225039882803768,towards real,20

@@ -1,9 +1,13 @@
 pandas==3.0.5
 numpy==2.5.3
 scikit-learn==1.9.1
+scipy
 matplotlib==3.11.2
 nltk==3.10.4
 joblib==1.6.0
 lime==0.2.0.1
 eli5==0.16.0
 jupyter
+
+torch
+transformers

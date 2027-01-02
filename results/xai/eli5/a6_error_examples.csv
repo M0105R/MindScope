@@ -1,0 +1,3 @@
+statement,label,model,p_fake,pred
+The Obama administration is refusing to directly arm the Kurds.,real,distilbert,0.7582,fake
+"More than 1,000 American soldiers have lost their lives in Afghanistan in the last 27 months. This is more than the combined total of the nine years before.",fake,bilstm,0.126,real
